@@ -20,7 +20,7 @@ export class MyElementcounter extends DDDSuper(I18NMixin(LitElement)) {
 
   constructor() {
     super();
-    this.title = "";
+    this.title = "Abhi-PSU's Element Counter";
     this.t = this.t || {};
     this.t = {
       ...this.t,
